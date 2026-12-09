@@ -2,8 +2,6 @@
 title: Privacy Policy — Parked Online Publisher
 ---
 
-# Privacy Policy — Parked Online Publisher
-
 *Effective: December 9, 2026*
 
 **What this app is.** Parked Online Publisher is a private tool used by a single person — the author of the Pinterest account [@parkedonline](https://www.pinterest.com/parkedonline/) — to publish their own posts about cars spotted on Street View to their own Pinterest boards. It is not offered to the public, and no one else can sign in to it.
