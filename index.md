@@ -17,6 +17,6 @@ Parked Online is a non-commercial hobby project by the author of the Telegram ch
 
 ## About this site
 
-This site describes the project and hosts the [privacy policy](privacy) of **Parked Online Publisher** — the author's private tool for publishing posts to the Pinterest account above.
+This site describes the project and hosts the [privacy policy](privacy) of **Parked Online Posting** — the author's private tool for publishing posts to the Pinterest account above.
 
 Contact: [open an issue on GitHub](https://github.com/Garagemeister/parkedonline/issues).
