@@ -10,10 +10,10 @@ Parked Online is a non-commercial hobby project by the author of the Telegram ch
 
 ## Where to follow
 
-- Pinterest — [@parkedonline](https://www.pinterest.com/parkedonline/)
-- Telegram (in Russian) — [@parkedcars](https://t.me/parkedcars)
-- Reddit — [r/Parked_in_Google](https://www.reddit.com/r/Parked_in_Google/)
-- Instagram — [@parked_in_google](https://www.instagram.com/parked_in_google/)
+- [Pinterest](https://www.pinterest.com/parkedonline/)
+- [Telegram](https://t.me/parkedcars) (in Russian)
+- [Reddit](https://www.reddit.com/r/Parked_in_Google/)
+- [Instagram](https://www.instagram.com/parked_in_google/)
 
 ## About this site
 
